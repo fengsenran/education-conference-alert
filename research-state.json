@@ -1,5 +1,5 @@
 {
-  "lastSentDay": "2026-12-01",
+  "lastSentDay": "2026-12-02",
   "papers": {
     "10.3102/00028312261503324": "2026-11-18",
     "10.1177/00380407261499649": "2026-11-20",
@@ -11,7 +11,9 @@
     "cnki-rss:2f5424545ee28b0c3634a497f4d9ce08dd918a1512328812fafcf11fb7f6b4dc": "2026-11-30",
     "paperzh教学与管理乡村小学小班化教育资源配置的失衡与精准补偿机制": "2026-11-30",
     "cnki-rss:da4e55602816fb3a8e63fa0a8decf93cdd7c97a747f1d2e88bffd9e7eb68e9fd": "2026-12-01",
-    "paperzh教学与管理少子化背景下精准差异化教育的生态体系构建": "2026-12-01"
+    "paperzh教学与管理少子化背景下精准差异化教育的生态体系构建": "2026-12-01",
+    "cnki-rss:d78e9ada2d924e092e8e678525e91182d8e0524601da75cfc43322e1bf11e16f": "2026-12-02",
+    "paperzh教学与管理教师发展取向下城乡义务教育师资的正义配置": "2026-12-02"
   },
   "policies": {
     "https://www.theguardian.com/news/2026/nov/24/the-numbers-are-very-stark-this-primary-school-is-the-heart-of-a-welsh-village-can-it-be-saved": "2026-11-28",
@@ -20,7 +22,11 @@
     "https://jyt.hlj.gov.cn/jyt/c110475/202611/c00_31993165.shtml": "2026-11-28",
     "https://jyt.fujian.gov.cn/jyyw/jyt/202611/t20261111_7248341.htm": "2026-11-28",
     "https://edu.gmw.cn/2026-11/30/content_39128307.htm": "2026-11-30",
-    "http://edu.people.com.cn/n1/2026/1201/c1006-40843314.html": "2026-12-01"
+    "http://edu.people.com.cn/n1/2026/1201/c1006-40843314.html": "2026-12-01",
+    "https://edu.gmw.cn/2026-12/02/content_39135092.htm": "2026-12-02",
+    "https://jyt.hlj.gov.cn/jyt/c110476/202612/c00_32000922.shtml": "2026-12-02",
+    "https://jyt.hlj.gov.cn/jyt/c110480/202612/c00_32001069.shtml": "2026-12-02",
+    "https://edu.gmw.cn/2026-12/02/content_39135114.htm": "2026-12-02"
   },
   "policyTitles": {
     "ThenumbersareverystarkThisprimaryschoolistheheartofaWelshvillageCanitbesaved": "2026-11-28",
@@ -29,6 +35,10 @@
     "黑龙江省人民政府关于印发黑龙江省教育发展十五五规划的通知": "2026-11-28",
     "总校制一场扎根山区的教育均衡实践": "2026-11-28",
     "山东深化基础教育综合改革": "2026-11-30",
-    "家门口的好学校不断涌现": "2026-12-01"
+    "家门口的好学校不断涌现": "2026-12-01",
+    "从浙江村小看AI时代乡村教育如何看见每一个人": "2026-12-02",
+    "黑龙江省职业教育条例全文来了": "2026-12-02",
+    "全面加强学校党建工作": "2026-12-02",
+    "济南三年新增学位10万余个夯实基础教育底盘": "2026-12-02"
   }
 }
