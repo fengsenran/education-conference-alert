@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "window": [
-    "2026-11-04",
-    "2026-12-03"
+    "2026-11-05",
+    "2026-12-04"
   ],
   "journals": [
     {
@@ -66,7 +66,7 @@
         "url": "https://oversea.cnki.net/knavi/rss/JYJI?language=CHS",
         "items": 20,
         "withAbstract": 20,
-        "truncatedAbstracts": 18,
+        "truncatedAbstracts": 19,
         "latest": "2026-10-15",
         "latestWithinWindow": false,
         "limitedToLatestItems": true
@@ -74,27 +74,27 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/0f298cacf0052da94e95b4c60615e5f9",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/be082193c62b000aa3a93d07ef9bac47",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/1617de9a673bd5286724a6621128534c",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/106f4bcb2dc2970589d80e7b112af602",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/3a24305f5e3d7d8381682f47a4335bef",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/6c9663a14b399c742bcccbc86e57e701",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/0c150367d3bbdbcb3fb3c180c876d44a",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/da49a809fbc0cad000ad37582f53e1c4",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/eeb2d5e6f3eb077d751fbf9633924f07",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/121acfb806776e5d18fc90e0d5e738d4",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/c00aabf9e09b827f4a2919e644cfe078",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/cb36cba1b6e36d614a20b6c6cd384838",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -122,11 +122,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/ec621ac889460477185d863c9d8e9169",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/e90e9d8606dfe563a27a88e5442554b2",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/e90e9d8606dfe563a27a88e5442554b2",
+          "url": "https://jyji.cbpt.cnki.net/portal/journal/portal/client/paper/ec621ac889460477185d863c9d8e9169",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -169,11 +169,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/2a28e1c13c060aebc5fb4bf34c2661fe",
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/53edce08c39b4bef18c0e03d1ef80f91",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/53edce08c39b4bef18c0e03d1ef80f91",
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/2a28e1c13c060aebc5fb4bf34c2661fe",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -182,7 +182,7 @@
         },
         {
           "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/b4c72012a5c517d53729112658aadbb6",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/19c603d08d075f2ff475033658073f69",
@@ -193,23 +193,23 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/1ee4ef4609b9921816e766658a2f6387",
-          "error": "HTTP 404"
-        },
-        {
           "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/e7bfd785e73c716548774fa5e048a355",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/4418dbe8e107a6fa338c190be3bfe4df",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/39b12e0a91f3e958565d24f4b04ddea3",
-          "error": "HTTP 404"
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/1ee4ef4609b9921816e766658a2f6387",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/d28eca18e3d9522927031992874eecec",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/39b12e0a91f3e958565d24f4b04ddea3",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -217,12 +217,12 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/d98d7c4340e45a6c0dcf96cca4690e92",
-          "error": "HTTP 404"
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/2363ade9d029221974871855d35ea8d4",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/2363ade9d029221974871855d35ea8d4",
-          "error": "HTTP 404"
+          "url": "https://xqjy.cbpt.cnki.net/portal/journal/portal/client/paper/d98d7c4340e45a6c0dcf96cca4690e92",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
       "latestPublication": "2026-10-01",
@@ -336,11 +336,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/a6511dcfba25e8a32671c5443a5789ec",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/b7a4cbc81507a05a65655ebc1537d7d9",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/b7a4cbc81507a05a65655ebc1537d7d9",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/a6511dcfba25e8a32671c5443a5789ec",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -352,11 +352,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/286c3136441e82aef352b597d0feb4e1",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/5698a5191fd3f974bb165cdd6d435c9f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/5698a5191fd3f974bb165cdd6d435c9f",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/286c3136441e82aef352b597d0feb4e1",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -376,11 +376,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/48c7f991ad4241e9885e3878970fc46d",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/8faa2e09f0aecede73527019e9fe28a0",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/8faa2e09f0aecede73527019e9fe28a0",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/48c7f991ad4241e9885e3878970fc46d",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -396,11 +396,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/3d2969a4338a9721577e5c16df1128f5",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/0bfbd0991d8b8c1f1429e44c44f35b25",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/0bfbd0991d8b8c1f1429e44c44f35b25",
+          "url": "https://dbss.cbpt.cnki.net/portal/journal/portal/client/paper/3d2969a4338a9721577e5c16df1128f5",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -476,7 +476,7 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/9d7cb6c42a0789751f22eb110a20a020",
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/8d4b1838a26bdc6f28ad93fbefcffd27",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -484,15 +484,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/8d4b1838a26bdc6f28ad93fbefcffd27",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/c7ec1bc45b95838c2321e4dde281c652",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/807a23206805108d540aa1ec3b0a37fb",
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/9d7cb6c42a0789751f22eb110a20a020",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -500,8 +492,16 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/807a23206805108d540aa1ec3b0a37fb",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/c7ec1bc45b95838c2321e4dde281c652",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/b342ec5ae84451f43099cf673e2f7c62",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/8e5e791db81ea0bd86313b8bb10963d8",
@@ -512,7 +512,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/5a57aa59525a2a1e304710804caf20f5",
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/c07ef75e881cd302e438d31291f2d03f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -520,19 +520,19 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/c07ef75e881cd302e438d31291f2d03f",
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/5a57aa59525a2a1e304710804caf20f5",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/2e40b8476867d6fc9b2da9174d593676",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/14d92ab8c059471c3a61d72b0edb5d66",
+          "error": "HTTP 404"
         },
         {
           "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/7b14e4e3a3b23bdfc9cff356c4563857",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/14d92ab8c059471c3a61d72b0edb5d66",
+          "url": "https://jyll.cbpt.cnki.net/portal/journal/portal/client/paper/2e40b8476867d6fc9b2da9174d593676",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
@@ -551,13 +551,13 @@
         },
         {
           "url": "https://xbjk.ecnu.edu.cn/CN/1000-5560/home.shtml",
-          "status": "read",
-          "directoryItems": 13
+          "status": "failed",
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://xbjk.ecnu.edu.cn/CN/article/showNewArticle.do",
-          "status": "read",
-          "directoryItems": 1
+          "status": "failed",
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://hdxk.cbpt.cnki.net/portal/journal/portal/client/index",
@@ -579,67 +579,9 @@
         "limitedToLatestItems": true
       },
       "truncated": false,
-      "articleFailures": [
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.001",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.002",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.003",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.004",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.005",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.006",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.007",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.008",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.009",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.010",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.011",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.012",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/article/showNewArticle.do",
-          "error": "fetch failed | ETIMEDOUT"
-        },
-        {
-          "url": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2026.11.013",
-          "error": "fetch failed | ETIMEDOUT"
-        }
-      ],
       "latestPublication": "2026-10-26",
-      "currentIssueRead": true,
-      "onlineFirstRead": true
+      "currentIssueRead": false,
+      "onlineFirstRead": false
     },
     {
       "name": "现代教育管理",
@@ -710,15 +652,15 @@
       "truncated": false,
       "articleFailures": [
         {
+          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/bb05d11e2f43a73053952f9f07fcfcc1",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/a1ad925f5cc6ca4f5df2fb6ceb07cee6",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/ccaed46b31bd04cb5ffe035b3ccae204",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/bb05d11e2f43a73053952f9f07fcfcc1",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -738,11 +680,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/2fcebf1272c8dd4b9b758e6971e5f2e4",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/d3f09df3f3f2c28817d5f5b0eb58aa5a",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/2fcebf1272c8dd4b9b758e6971e5f2e4",
+          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/80710150f005c359164cf4f0e5d04c60",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -751,10 +697,6 @@
         },
         {
           "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/f9a7a411b1e34a2acc3e35942aa30ddb",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://mzjy.cbpt.cnki.net/portal/journal/portal/client/paper/80710150f005c359164cf4f0e5d04c60",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -809,23 +751,23 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/3fa495e836361bd7250ee77edf353a1b",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/3c74bff0b784ed3c17fc4b5b5738699f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/bb08ec0ebe44eac7e45398d058bd6b13",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/4c18088caa4bad286c33cf36a69e81aa",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/5ee5f48b92450a4e6d21951c584d0a1d",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/bf0b278efb4a26bc4b736a3939040882",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/c3def7b8d0f051e10c018c0c202838d2",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/7db5bf951beeb67e0217c0ced20828ef",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/7be6bbcc03d6ecad4ce9f57393a101d4",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/a6fb8e11a045c5656e1e94d11b54d915",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -845,11 +787,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/43f0160c3cd51007e261c61729338900",
-          "error": "HTTP 404"
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/0ed0dddacccdf888feb8fea8da8b75e6",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/0ed0dddacccdf888feb8fea8da8b75e6",
+          "url": "https://czyj.cbpt.cnki.net/portal/journal/portal/client/paper/43f0160c3cd51007e261c61729338900",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1048,19 +990,19 @@
       ],
       "parsed": 20,
       "dated": 20,
-      "inWindow": 0,
+      "inWindow": 10,
       "state": "partial",
       "rss": {
         "url": "https://oversea.cnki.net/knavi/rss/GJXZ?language=CHS",
         "items": 20,
         "withAbstract": 20,
-        "truncatedAbstracts": 18,
-        "latest": "2026-10-15",
-        "latestWithinWindow": false,
+        "truncatedAbstracts": 19,
+        "latest": "2026-11-15",
+        "latestWithinWindow": true,
         "limitedToLatestItems": true
       },
       "truncated": false,
-      "latestPublication": "2026-10-15",
+      "latestPublication": "2026-11-15",
       "currentIssueRead": false,
       "onlineFirstRead": false
     },
@@ -1095,11 +1037,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/c5545c5abffc4841750d6fd0b2c08b68",
+          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/5a02b08f7c755e25575cd2d6e70c637f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/5a02b08f7c755e25575cd2d6e70c637f",
+          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/c5545c5abffc4841750d6fd0b2c08b68",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1107,15 +1049,19 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/a6902f5ffc6b408c09deb417a8c78fc1",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
           "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/35d35ec976cfd233469a19d92566108c",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/a6902f5ffc6b408c09deb417a8c78fc1",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/88596db403eab05d1b818ec4de2e1bb7",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/65e03b701271d61313c424bbbb1176dc",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1127,15 +1073,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/65e03b701271d61313c424bbbb1176dc",
+          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/0ddd9982f5485fc3e733190cae8c6610",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/39cabd803d9982100caa8568b5bbdb56",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://bjjy.cbpt.cnki.net/portal/journal/portal/client/paper/0ddd9982f5485fc3e733190cae8c6610",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1317,12 +1259,16 @@
         "items": 20,
         "withAbstract": 20,
         "truncatedAbstracts": 20,
-        "latest": "2026-11-30",
+        "latest": "2026-12-03",
         "latestWithinWindow": true,
         "limitedToLatestItems": true
       },
       "truncated": false,
       "articleFailures": [
+        {
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/2e20380df1a7976a11c9baa3934174aa",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
         {
           "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/9642df3f602654b6a0dcd805dee6d292",
           "error": "文章题目与已核验目录不一致，暂不采纳"
@@ -1332,15 +1278,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/2e20380df1a7976a11c9baa3934174aa",
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/d8f1591de67c2ca2bca30f1a21a29696",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/ebc5a94b0739f2a9c06f229e9bba5bc3",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/d8f1591de67c2ca2bca30f1a21a29696",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1360,7 +1302,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/93a18236967bfdba6aa11b1b8dbb1641",
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/3a6afe1ec4bb1bc22b995110e266ddac",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1368,7 +1310,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/3a6afe1ec4bb1bc22b995110e266ddac",
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/93a18236967bfdba6aa11b1b8dbb1641",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1376,19 +1318,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/cc13868b82b6439b0c37b3c898bceba7",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
           "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/797bdd6b958412641a092263f6aa826c",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/a83303d311a448283100bdfacd992ab3",
-          "error": "HTTP 404"
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/cc13868b82b6439b0c37b3c898bceba7",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/9dfa54747f25e241360df92f1d6e4acf",
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/a83303d311a448283100bdfacd992ab3",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1396,11 +1334,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/9dfa54747f25e241360df92f1d6e4acf",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://jxgl.cbpt.cnki.net/portal/journal/portal/client/paper/f00b2b9ae34d19c392aeb2ac082775d9",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
-      "latestPublication": "2026-11-30",
+      "latestPublication": "2026-12-03",
       "currentIssueRead": true,
       "onlineFirstRead": true
     },
@@ -1448,8 +1390,8 @@
         },
         {
           "url": "https://tje.ioe.tsinghua.edu.cn/default.aspx",
-          "status": "read",
-          "directoryItems": 19
+          "status": "failed",
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://qhdj.cbpt.cnki.net/portal/journal/portal/client/index",
@@ -1471,86 +1413,8 @@
         "limitedToLatestItems": true
       },
       "truncated": false,
-      "articleFailures": [
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605002",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605003",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605001",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605006",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605004",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605005",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605008",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605009",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605007",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605012",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605010",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605011",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605014",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605013",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605015",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605016",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605018",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605017",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "http://tje.ioe.tsinghua.edu.cn//oa/darticle.aspx?type=view&id=202605019",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        }
-      ],
       "latestPublication": "2026-10-20",
-      "currentIssueRead": true,
+      "currentIssueRead": false,
       "onlineFirstRead": false
     },
     {
@@ -1584,11 +1448,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/8457486d7cba21413f2300787e4268e8",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/8d0e973fd2e7c10e2afc4631f4db2e1b",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/8d0e973fd2e7c10e2afc4631f4db2e1b",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/8457486d7cba21413f2300787e4268e8",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1596,7 +1460,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/01950b718468f4df8c61796091f6b1ed",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/9ea87374ef0eb2e9d1df1f22adcada56",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1604,7 +1468,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/9ea87374ef0eb2e9d1df1f22adcada56",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/01950b718468f4df8c61796091f6b1ed",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1620,7 +1484,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/884df10502d059dfa5cfdabc903e372e",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/7f2db8bc081c19e6ae20218688d9ec2f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1628,7 +1492,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/7f2db8bc081c19e6ae20218688d9ec2f",
+          "url": "https://wgjn.cbpt.cnki.net/portal/journal/portal/client/paper/884df10502d059dfa5cfdabc903e372e",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1691,12 +1555,12 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/e573bc0c6027aaf22004cdc496b20365",
+          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/fe80d48c1df7b45a6f4f536b6738c89d",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/f459ddfdfbd9d48c012e731f740de9e5",
-          "error": "HTTP 404"
+          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/e573bc0c6027aaf22004cdc496b20365",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/96b0c1f2688d0686a2d8a7920b1b0daf",
@@ -1708,22 +1572,22 @@
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/b6ee50f4cacaa4ab8711d8e729b7c71e",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/d79d1af464dd99db301857f3c4202b18",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/b6ca52d0077fdff1b8e615fbc3032e8a",
+          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/f459ddfdfbd9d48c012e731f740de9e5",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/788b9d590a93de9b5e4797526c02eb61",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/d9146b8716eeeb8b7e4a3c717763380e",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/788b9d590a93de9b5e4797526c02eb61",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -1732,7 +1596,7 @@
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/9cb42fa7075e5ea7d5e122134f264d3d",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gggl.cbpt.cnki.net/portal/journal/portal/client/paper/b88c98e5d51b4a1b928b541405891773",
@@ -1774,59 +1638,59 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/7648d8504cb291325acb029ad44002af",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/2921cbe7c1573ae4f5eb31cb5156249e",
-          "error": "HTTP 404"
-        },
-        {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/18ab38eef05f5f52d23834d720a9e7d4",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/2921cbe7c1573ae4f5eb31cb5156249e",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/7648d8504cb291325acb029ad44002af",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/dd8f597ed45a048260a1320c76c0e640",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/f50942997d4d036c9e1151c70e4f12f9",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/8238a7ed44064c1891cc1251325a4cf2",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/f50942997d4d036c9e1151c70e4f12f9",
-          "error": "HTTP 404"
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/d8065569d7c75ebddf3daa8d4963ddfc",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/18bd1da937a745a2d7b5233fde003411",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/d8065569d7c75ebddf3daa8d4963ddfc",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/b4cce3a0996509b5c25dbe275b7c63e0",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/2338ee4158bc9c7ad38e92c561cf9e20",
-          "error": "HTTP 404"
-        },
-        {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/5309b318bbb22ba25674e03fb3246d95",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/315aaedfc5ac254ff9ee7e365521fc99",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/5708630755d0885aeede451ed4c0e19f",
-          "error": "HTTP 404"
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/2338ee4158bc9c7ad38e92c561cf9e20",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/e473c86808ffa9c9f8d06db7b133e33e",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://njwt.cbpt.cnki.net/portal/journal/portal/client/paper/5708630755d0885aeede451ed4c0e19f",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
@@ -1879,7 +1743,7 @@
         {
           "url": "https://tsjy.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
@@ -1964,15 +1828,15 @@
       "truncated": false,
       "articleFailures": [
         {
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/0f74cc6ff13b4115a7deaa889bde8ff0",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/9e0549695a2b2aea4681312eb0390787",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/13f67efa09a4324b46497f16c38c5045",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/0f74cc6ff13b4115a7deaa889bde8ff0",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2000,6 +1864,10 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/a1495f670cc393d449928c232ea26ceb",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/801027acc2305ecc93029a170013cddf",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
@@ -2008,11 +1876,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/a1495f670cc393d449928c232ea26ceb",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/cc63d56e37669d9fb6186c1f2afe5c30",
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/489f122a5b620219e3e5cb4ec7e1237d",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2020,7 +1884,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/489f122a5b620219e3e5cb4ec7e1237d",
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/cc63d56e37669d9fb6186c1f2afe5c30",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/814d5ae37fe0f5e01d79d1633d38e89b",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2032,7 +1900,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/814d5ae37fe0f5e01d79d1633d38e89b",
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/8359f03c037b17d8d5f04d49dabfadcc",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2040,19 +1908,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/8359f03c037b17d8d5f04d49dabfadcc",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/c422ca3b428ee7faac6e0f587f02b443",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/8ab6f0cee2fa40895bd749683e22e9b5",
-          "error": "HTTP 404"
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/eb151067448c0f95a354c33209a61236",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/eb151067448c0f95a354c33209a61236",
+          "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/8ab6f0cee2fa40895bd749683e22e9b5",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2061,11 +1925,11 @@
         },
         {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/XKJY_0504700b-baf2-49c2-a4f3-9cd90623c58f",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/674fe0d04868a516d7e87315acfab793",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://xkjy.cbpt.cnki.net/portal/journal/portal/client/paper/XKJY_db1b48bd-6f5b-4871-ae55-0fee6726f25e",
@@ -2093,7 +1957,7 @@
         {
           "url": "https://zhjy.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
@@ -2126,17 +1990,17 @@
         {
           "url": "https://rkyj.ruc.edu.cn/CN/1000-6087/home.shtml",
           "status": "failed",
-          "error": "页面要求登录或验证"
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://rkyj.ruc.edu.cn/CN/article/showNewArticle.do",
           "status": "failed",
-          "error": "页面要求登录或验证"
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://rkyz.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
@@ -2169,7 +2033,7 @@
         {
           "url": "https://ggglyzc.ruc.edu.cn/CN/2095-4026/home.shtml",
           "status": "failed",
-          "error": "fetch failed | DEPTH_ZERO_SELF_SIGNED_CERT | self-signed certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+          "error": "fetch failed | ETIMEDOUT"
         },
         {
           "url": "https://ggzc.cbpt.cnki.net/portal/journal/portal/client/index",
@@ -2302,11 +2166,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/80fddf20390ce215d9dce30f661d474a",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/7a98a576b94f9b3fdff1556613bf92da",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/7a98a576b94f9b3fdff1556613bf92da",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/80fddf20390ce215d9dce30f661d474a",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2318,11 +2182,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/970d130051ab33d053245fd8ffb0c81e",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/b9093eab4bca0a25bc5367435847fb27",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/b9093eab4bca0a25bc5367435847fb27",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/970d130051ab33d053245fd8ffb0c81e",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2330,11 +2194,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/0d36c641f9a3b5bb4fdc8c219730befc",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/55b7ef243f61a6ebb3ee65b791e74545",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/55b7ef243f61a6ebb3ee65b791e74545",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/0d36c641f9a3b5bb4fdc8c219730befc",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2342,11 +2206,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/3af324daf81aeb7eac74c78103213984",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/96d5194c873482148ea425ae08ae8b7e",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/96d5194c873482148ea425ae08ae8b7e",
+          "url": "https://wgzx.cbpt.cnki.net/portal/journal/portal/client/paper/3af324daf81aeb7eac74c78103213984",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
@@ -2631,11 +2495,11 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/c38b835e03036842ef8d501b5f02d581",
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/6f076563ccc5188a0a00111eac33bc54",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/6f076563ccc5188a0a00111eac33bc54",
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/c38b835e03036842ef8d501b5f02d581",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2643,11 +2507,11 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/1d5d42b6466978d2db0c6886d67c61d0",
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/afc89a6ba589401ced29728cd6bce350",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/afc89a6ba589401ced29728cd6bce350",
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/1d5d42b6466978d2db0c6886d67c61d0",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2679,10 +2543,6 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/e72bedc8bf0ccdae0e6e249e42bc8476",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
           "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/9f1f795c8abd15f8a5c89a669154d63c",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
@@ -2691,11 +2551,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/3066414fc1d065801f6811a68a6ef854",
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/e72bedc8bf0ccdae0e6e249e42bc8476",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/42a88586899511e0ceeb4dd6014a8a6d",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://wgjy.cbpt.cnki.net/portal/journal/portal/client/paper/3066414fc1d065801f6811a68a6ef854",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
@@ -2709,13 +2573,8 @@
       "attempts": [
         {
           "url": "https://oversea.cnki.net/knavi/rss/YJSY?language=CHS",
-          "status": "failed",
-          "error": "RSS刊名与目标期刊不一致"
-        },
-        {
-          "url": "https://navi.cnki.net/knavi/rss/YJSY",
-          "status": "failed",
-          "error": "公共RSS读取超时"
+          "status": "read",
+          "directoryItems": 20
         },
         {
           "url": "https://yjsy.cbpt.cnki.net/portal/journal/portal/client/index",
@@ -2723,12 +2582,21 @@
           "error": "HTTP 500"
         }
       ],
-      "parsed": 0,
-      "dated": 0,
+      "parsed": 20,
+      "dated": 20,
       "inWindow": 0,
-      "state": "unavailable",
+      "state": "partial",
+      "rss": {
+        "url": "https://oversea.cnki.net/knavi/rss/YJSY?language=CHS",
+        "items": 20,
+        "withAbstract": 20,
+        "truncatedAbstracts": 18,
+        "latest": "2026-09-20",
+        "latestWithinWindow": false,
+        "limitedToLatestItems": true
+      },
       "truncated": false,
-      "latestPublication": null,
+      "latestPublication": "2026-09-20",
       "currentIssueRead": false,
       "onlineFirstRead": false
     },
@@ -2763,15 +2631,15 @@
       "truncated": false,
       "articleFailures": [
         {
-          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/44186e7568a7ba5422cee1c3705842d2",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/fa0181148b8260e20aff019870f36421",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/b4ec8b84f12e3d7be3f6a90e95b59831",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/44186e7568a7ba5422cee1c3705842d2",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2799,15 +2667,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/03f70d81fe69341cb484da45f2b6830c",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/e9bd109cc1f43814a709976e26cfe9fa",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/d45312c35039b4c672153a1c2c9eeee4",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/03f70d81fe69341cb484da45f2b6830c",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2823,10 +2691,6 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/05c7f0a923f1479b081da1ae694ef8f7",
-          "error": "HTTP 404"
-        },
-        {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/4c295ed0b55610291e562a3a3f22f629",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
@@ -2835,8 +2699,12 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/05c7f0a923f1479b081da1ae694ef8f7",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/473296272162acf158d10df960a2c020",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/7ed538ee6b870654884217a9fa501520",
@@ -2847,7 +2715,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/2173d340e5286f4c412316f3a6e55799",
+          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/5fb03a296741d54a15f0fe4d2482f012",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -2855,12 +2723,12 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/5fb03a296741d54a15f0fe4d2482f012",
+          "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/2173d340e5286f4c412316f3a6e55799",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://szjk.cbpt.cnki.net/portal/journal/portal/client/paper/87ae5ca0fbb560343b3b1407fd008f9e",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
       "latestPublication": "2026-11-11",
@@ -2879,7 +2747,7 @@
         {
           "url": "https://rkxk.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
@@ -3021,7 +2889,7 @@
         {
           "url": "https://oversea.cnki.net/knavi/rss/SDJK?language=CHS",
           "status": "read",
-          "directoryItems": 20
+          "directoryItems": 12
         },
         {
           "url": "https://sdjk.cbpt.cnki.net/portal/journal/portal/client/index",
@@ -3029,21 +2897,21 @@
           "error": "HTTP 500"
         }
       ],
-      "parsed": 20,
-      "dated": 20,
+      "parsed": 12,
+      "dated": 12,
       "inWindow": 0,
       "state": "partial",
       "rss": {
         "url": "https://oversea.cnki.net/knavi/rss/SDJK?language=CHS",
-        "items": 20,
-        "withAbstract": 20,
-        "truncatedAbstracts": 17,
-        "latest": "2026-08-28",
+        "items": 12,
+        "withAbstract": 12,
+        "truncatedAbstracts": 12,
+        "latest": "2026-10-28",
         "latestWithinWindow": false,
-        "limitedToLatestItems": true
+        "limitedToLatestItems": false
       },
       "truncated": false,
-      "latestPublication": "2026-08-28",
+      "latestPublication": "2026-10-28",
       "currentIssueRead": false,
       "onlineFirstRead": false
     },
@@ -3082,11 +2950,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/bba6f4ba8654a3d034918f882885025c",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/25955aa565e9e63d138b3cb585e1d313",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/bba6f4ba8654a3d034918f882885025c",
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/013fa15115f460e4f313cec0a9b9bc21",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -3098,15 +2970,7 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/013fa15115f460e4f313cec0a9b9bc21",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/cf30e26512bb6ac7b63bfaa6618fb6bb",
-          "error": "文章题目与已核验目录不一致，暂不采纳"
-        },
-        {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/4d7590e560d5aa0abb9aa329ebd17221",
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/3ead9f6e7562a273431ba0cf796b1b35",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -3114,15 +2978,19 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/005e322ae939b56efbea9368c5cc85d9",
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/4d7590e560d5aa0abb9aa329ebd17221",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/516c8a10681ce267ddb3eedc0a49fb97",
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/cf30e26512bb6ac7b63bfaa6618fb6bb",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/5c0a1ebdbcba2b0360fe69a0380550b0",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/005e322ae939b56efbea9368c5cc85d9",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -3150,15 +3018,15 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/84bf7347bf930450e380a5132e4a81b7",
-          "error": "HTTP 404"
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/198cb34047d39a4e60ad9c06bac951c3",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/43af5f93d55996ffc98798631de2eacb",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/198cb34047d39a4e60ad9c06bac951c3",
+          "url": "https://fljy.cbpt.cnki.net/portal/journal/portal/client/paper/84bf7347bf930450e380a5132e4a81b7",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -3202,10 +3070,6 @@
       "articleFailures": [
         {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/e41c1a77a6c06a1bf6bb7ec1c40753dd",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/3332f64a76a9d984cd1f250fbabe5baa",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
@@ -3213,36 +3077,40 @@
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
+          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/3332f64a76a9d984cd1f250fbabe5baa",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/7bb874e69d66f82cc0d7c8cd89fe35dd",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/7383005e7c9abc1573ab02f17f087eeb",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/71184f076b998e9ef102c9796a781c1c",
-          "error": "HTTP 404"
-        },
-        {
-          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/fb22521047dd36dcd21fc4f167efc7db",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/8ca0d33ee3e104eda30f7116dcf82c43",
-          "error": "HTTP 404"
+          "error": "文章题目与已核验目录不一致，暂不采纳"
+        },
+        {
+          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/fb22521047dd36dcd21fc4f167efc7db",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
           "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/c84ffa8a5933731355e5fa5d95dda69b",
           "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/147da2a0db63ae02e3182ad97c6f3e4d",
-          "error": "HTTP 404"
+          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/542f0a18ac03b21bdfb21a719f4b382b",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         },
         {
-          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/542f0a18ac03b21bdfb21a719f4b382b",
-          "error": "HTTP 404"
+          "url": "https://gdsz.cbpt.cnki.net/portal/journal/portal/client/paper/147da2a0db63ae02e3182ad97c6f3e4d",
+          "error": "文章题目与已核验目录不一致，暂不采纳"
         }
       ],
       "latestPublication": "2026-09-15",
@@ -3261,7 +3129,7 @@
         {
           "url": "https://rkjj.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "页面刊名与目标期刊不一致或无法核验"
         }
       ],
       "parsed": 20,
@@ -3289,7 +3157,7 @@
         {
           "url": "https://oversea.cnki.net/knavi/rss/SHEH?language=CHS",
           "status": "read",
-          "directoryItems": 19
+          "directoryItems": 20
         },
         {
           "url": "https://www.society.shu.edu.cn/CN/volumn/home.shtml",
@@ -3304,21 +3172,21 @@
         {
           "url": "https://sheh.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
-      "parsed": 19,
-      "dated": 19,
+      "parsed": 20,
+      "dated": 20,
       "inWindow": 0,
       "state": "partial",
       "rss": {
         "url": "https://oversea.cnki.net/knavi/rss/SHEH?language=CHS",
-        "items": 19,
-        "withAbstract": 19,
-        "truncatedAbstracts": 19,
+        "items": 20,
+        "withAbstract": 20,
+        "truncatedAbstracts": 20,
         "latest": "2026-09-20",
         "latestWithinWindow": false,
-        "limitedToLatestItems": false
+        "limitedToLatestItems": true
       },
       "truncated": false,
       "latestPublication": "2026-09-20",
@@ -3337,7 +3205,7 @@
         {
           "url": "https://cxgh.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
@@ -3370,7 +3238,7 @@
         {
           "url": "https://jyky.cbpt.cnki.net/portal/journal/portal/client/index",
           "status": "failed",
-          "error": "HTTP 404"
+          "error": "HTTP 500"
         }
       ],
       "parsed": 20,
